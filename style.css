@@ -1,0 +1,32 @@
+body {
+    background-image: url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+.header {
+    width: 100%;
+}
+
+.navbar {
+    padding: 15px;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color: lightblue;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: #ced4da;
+    outline: none;
+}
+input.form-control:focus {
+    box-shadow: none !important;
+    outline: none !important;
+    border: 1px solid #ced4da !important;
+}
